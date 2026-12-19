@@ -1,0 +1,15 @@
+{
+  "name": "Next.js React + Tailwind Codespace",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "forwardPorts": [3000],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "humao.rest-client"
+      ]
+    }
+  },
+  "postCreateCommand": "npm install"
+}
